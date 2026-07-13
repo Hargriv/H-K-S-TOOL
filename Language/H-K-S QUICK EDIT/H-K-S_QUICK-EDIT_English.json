@@ -1,0 +1,20 @@
+{
+    "qe_title": "H-K-S Quick Edit Extension",
+    "browse_btn": "Browse APK",
+    "pkg_lbl": "Package Name Target",
+    "vname_lbl": "Version Name Target",
+    "vcode_lbl": "Version Code Target",
+    "app_lbl": "Application Title Target (Manifest Label)",
+    "string_lbl": "Application String Value (@string/ target mapping)",
+    "min_lbl": "Min SDK",
+    "target_lbl": "Target SDK",
+    "build_lbl": "Build SDK",
+    "patch_btn": "RECOMPILE",
+    "overwrite_chk": "Overwrite original input file",
+    "copy_log_ctx": "Copy",
+    "clear_log_ctx": "Clear",
+    "paste_log_ctx": "Paste",
+    "err_bin": "[-] Critical Error: reandroid jar container missing inside bin/reandroid/",
+    "err_java_missing": "Error! Java is missing! Open H-K-S TOOL and download the binaries from the settings menu.",
+    "donate_btn": "DONATE ❤️"
+}
