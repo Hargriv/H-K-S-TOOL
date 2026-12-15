@@ -1,0 +1,40 @@
+{
+
+    "base_theme": "Dark",                   // Base theme mode: "Dark", "Light", or "System" (disables automatic luminance variant detection)
+    "background_color": "#10141B",          // Main background color for all windows, tabs, and panels (forced opaque, alpha = 255)
+    "foreground_color": "#DCE6F2",          // Primary text color for headers, labels, active selects, and checkboxes (auto-adjusted if luminance delta < 55.0)
+    "input_bg_color": "#171E29",            // Background color for text inputs (Entry), dropdowns (Select), and input-styled cards
+    "input_border_color": "#263547",        // Border color for inputs, dropdowns, and horizontal/vertical separators
+    "menu_bg_color": "#141A23",             // Background color for popup dropdown menus, context menus, and modal overlays
+    "placeholder_color": "#6C7D93",         // Hint/placeholder text color inside empty input fields
+    "button_bg_color": "#1C2533",           // Background color for standard uncolored system/dialog buttons
+    "disabled_color": "#7F93AD",            // Foreground text and icon color for disabled controls (alias: "disabled_fg_color"; auto-adjusted if luminance delta < 75.0)
+    "disabled_bg_color": "#141A24",         // Background fill color for disabled buttons (alias: "disabled_button_color"; defaults to 94% background + 6% foreground blend)
+    "terminal_bg": "#0B0F14",               // Background color for log terminal viewports across main and extended module windows
+    "terminal_fg": "#00FF9C",               // Monospace log text color in terminal viewports (auto-adjusted if contrast against terminal_bg is too low)
+    "terminal_border_color": "#1E3246",     // Outer border color surrounding terminal log viewports
+    "terminal_font_size": 13,               // Monospace terminal font size in points (valid range: 8..36)
+    "active_tab_color": "#00D4FF",          // Primary theme accent color for active tab indicators, focus highlights, and key UI markers
+    "selection_color": "#00D4FF55",         // Text selection highlight color in inputs and terminal logs (supports #RRGGBBAA alpha)
+    "scrollbar_color": "#2B4257",           // Scrollbar thumb/handle color
+    "switch_color": "#00E676",              // Active fill color for enabled toggle switches (e.g. MULTI-MODE)
+    "checkbox_color": "#00D4FF",            // Active fill/accent color for checked checkboxes
+    "switch_border_color": "#00E676B0",     // Outline border color for toggle switches (supports #RRGGBBAA alpha)
+    "checkbox_border_color": "#00D4FFB0",   // Outline border color for checkboxes (supports #RRGGBBAA alpha)
+    "button_border_color": "#00D4FF99",     // Outline border color for custom styled action buttons (supports #RRGGBBAA alpha)
+    "switch_style": "Neon",                 // Toggle switch visual preset: "Default", "Neon", "Cyberpunk", "Classic", or "Minimal"
+    "checkbox_style": "Cyberpunk",          // Checkbox visual preset: "Default", "Cyberpunk", "Classic", "Glow", or "Flat"
+    "scrollbar_style": "Slim",              // Scrollbar visual preset: "Default", "Slim", "Classic", "Wide", or "Glow"
+    "button_style": "Cyberpunk",            // Custom button visual preset: "Default", "Cyberpunk", "Classic", "Neon", or "Minimal"
+    "corner_radius": 4,                     // Global fallback corner radius in pixels (valid range: 0..24)
+    "switch_radius": 10,                    // Toggle switch track and thumb corner radius in pixels (valid range: 0..24)
+    "checkbox_radius": 2,                   // Checkbox frame corner radius in pixels (valid range: 0..24)
+    "button_radius": 3,                     // Custom button corner radius in pixels (valid range: 0..24)
+    "input_radius": 3,                      // Text input and dropdown corner radius in pixels (valid range: 0..24)
+    "border_width": 1,                      // Global fallback border stroke width in pixels (valid range: 0..4)
+    "switch_border_width": 1.5,             // Toggle switch border stroke width in pixels (valid range: 0..3, supports decimals)
+    "checkbox_border_width": 1.5,           // Checkbox border stroke width in pixels (valid range: 0..3, supports decimals)
+    "button_border_width": 1,               // Custom button border stroke width in pixels (valid range: 0..4)
+    "scrollbar_width": 9,                   // Expanded scrollbar width in pixels on hover (valid range: 4..32)
+    "scrollbar_small_width": 13             // Collapsed scrollbar width in pixels when idle (valid range: 1..16)
+}
